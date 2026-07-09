@@ -8,9 +8,6 @@ const photos = [
   { file: "pic4.png", caption: "" }
 ];
 
-/* ============================================================
-   COMPONENT
-   ============================================================ */
 
 export default function Gallery() {
   const [activeIndex, setActiveIndex] = useState(null);
@@ -57,7 +54,7 @@ export default function Gallery() {
               className="group relative rounded-xl overflow-hidden bg-white border border-stone-200 shadow-sm aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-amber-600"
             >
               <img
-                src={"/gallery/" + p.file}
+                src={`${import.meta.env.BASE_URL}gallery/${p.file}`}
                 alt={p.caption || `Gallery photo ${i + 1}`}
                 className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 onError={(e) => {
@@ -101,7 +98,7 @@ export default function Gallery() {
           </button>
 
           <img
-            src={"/gallery/" + photos[activeIndex].file}
+            src={`${import.meta.env.BASE_URL}gallery/${photos[activeIndex].file}`}
             alt={photos[activeIndex].caption || `Gallery photo ${activeIndex + 1}`}
             className="max-h-full max-w-full object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}

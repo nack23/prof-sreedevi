@@ -31,7 +31,6 @@ const currentMembers = [
   { name: "Sujata Gautam", role: "Full Time PhD Scholar" },
   { name: "Anindya Kanti Roy", role: "Junior Research Fellow" },
 ];
-
 const alumni = [
   { name: "Dr Meenakshi Pokhriyal", role: "Emissions Reduction Technologist, R&D Associate", org: "Sheffield University, United Kingdom" },
   { name: "Dr Vaibhav Pandey", role: "Executive (Carbon Capture & Utilization)", org: "NETRA NTPC Limited" },
@@ -42,6 +41,12 @@ const alumni = [
   { name: "Dr Sachin Tomar", role: "Sr. Research Scientist", org: "Greenzo Energy Pvt. Ltd." },
   { name: "Dr Komal Tripathi", role: "Assistant Professor", org: "Department of Chemical Engineering, IIT Roorkee", verify: true },
   { name: "Dr Shashank Bahri", role: "Research & Development Engineer", org: "UOP Honeywell", verify: true },
+  { name: "Dr Rajeev Kumar", role: "Chief Manager", org: "Bharat Petroleum Corporate R&D Centre" },
+  { name: "Dr Komal Kumar", role: "Process Research Scientist", org: "PI Industries, Udaipur", verify: true },
+  { name: "Dr Gul Afreen", role: "Post Doctoral Researcher", org: "TU Delft, Netherlands" },
+  { name: "Dr Kaisar Ahmed", role: "Postdoctoral Fellow", org: "Khalifa University, UAE" },
+  { name: "Dr Pranab Rakshit", role: "Chief Manager", org: "Bharat Petroleum Corporate R&D Centre" },
+  { name: "Dr Sonal", role: "Assistant Professor", org: "MNIT, Jaipur" },
   { name: "Dr Heena Dhawan", role: "Post Doctoral Researcher", org: "University of Antwerp, Belgium" },
   { name: "Dr Rajarshi Bandyopadhyay", role: "Principal Engineer", org: "Haldor Topsoe, Texas, USA" },
   { name: "Dr Firdaus Paarveen", role: "Post Doctoral Researcher", org: "University of Liverpool, UK" },
@@ -68,9 +73,13 @@ function colorFor(name) {
   return PALETTE[Math.abs(h) % PALETTE.length];
 }
 
-
+/* ============================================================
+   PHOTO PATH — uses BASE_URL so images resolve correctly both
+   on localhost and when deployed to GitHub Pages (subpath).
+   Save each photo as: public/members/<group>/<Full Name>.png
+   ============================================================ */
 function photoPath(name, group) {
-  return `/members/${group}/${encodeURIComponent(name)}.png`;
+  return `${import.meta.env.BASE_URL}members/${group}/${encodeURIComponent(name)}.png`;
 }
 
 const TABS = [

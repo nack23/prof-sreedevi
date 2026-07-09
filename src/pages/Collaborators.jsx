@@ -81,7 +81,7 @@ export default function Collaborators() {
         <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 md:p-10 mb-16">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
             {sponsors.map((s, i) => (
-              <LogoCard key={i} src={"/sponsors/" + s.file} name={s.name} />
+              <LogoCard key={i} src={`${import.meta.env.BASE_URL}sponsors/${s.file}`} name={s.name} />
             ))}
           </div>
         </div>
@@ -93,7 +93,7 @@ export default function Collaborators() {
         <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 md:p-10 mb-16">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
             {international.map((s, i) => (
-              <LogoCard key={i} src={"/international/" + s.file} name={s.name} />
+              <LogoCard key={i} src={`${import.meta.env.BASE_URL}international/${s.file}`} name={s.name} />
             ))}
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function Collaborators() {
         <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 md:p-10">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
             {industrial.map((s, i) => (
-              <LogoCard key={i} src={"/industrial/" + s.file} name={s.name} />
+              <LogoCard key={i} src={`${import.meta.env.BASE_URL}industrial/${s.file}`} name={s.name} />
             ))}
           </div>
         </div>

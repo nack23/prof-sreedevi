@@ -78,7 +78,7 @@ function FacilityCard({ name, images }) {
           className="relative h-32 flex items-center justify-center transition-transform duration-300 hover:scale-105"
         >
           <img
-            src={"/facilities/" + file}
+            src={`${import.meta.env.BASE_URL}facilities/${file}`}
             alt={name}
             title={name}
             className="max-h-full max-w-full object-contain"
