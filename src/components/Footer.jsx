@@ -1,10 +1,6 @@
 import React from "react";
 
-/* ============================================================
-   BANNER IMAGE — put this file in: public/footer/banner.png
-   (the reaction-pipeline strip image shown above the footer)
-   ============================================================ */
-const BANNER_SRC = "/footer/banner.png";
+const BANNER_SRC = `${import.meta.env.BASE_URL}footer/banner.png`;
 
 const DARK = "#0b3a35";
 
