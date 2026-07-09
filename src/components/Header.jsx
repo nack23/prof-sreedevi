@@ -231,7 +231,7 @@ function HeaderBanner() {
         {/* LEFT LOGO */}
         <div className="flex flex-row md:flex-col items-center gap-2.5 md:gap-0.5 md:min-w-[220px] order-1">
           <img
-            src="/logo.png"
+            src={`${import.meta.env.BASE_URL}logo.png`}
             alt="IIT Delhi logo"
             className="w-9 h-9 md:w-[60px] md:h-[60px] object-contain shrink-0"
           />

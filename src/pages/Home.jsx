@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 // --- IMAGES ---
-const profImage = "/prof.png"; 
+const profImage = `${import.meta.env.BASE_URL}prof.png`;
 
 const sliderImages = [
   "/s1.png",
@@ -28,8 +28,7 @@ const sliderImages = [
   "/s22.png",
   "/s23.png",
   "/s24.png"
-  
-]; 
+].map((name) => `${import.meta.env.BASE_URL}${name}`); 
 
 const updates = [
   "1st Prize in HPCL New Generation Ideation Contest (NGIC 2025) to Debarun Banerjee and Prof. Sreedevi",
@@ -41,7 +40,7 @@ const updates = [
   "GYTI Appreciation Award 2024 to Debarun Banerjee",
   "Runners-up in Pan-IIT Energy Hackathon 2026 at India Energy Week to Team IIT Delhi (Swagat Sabyasachi Sahoo, Manogya Chordia, Debarun Banerjee)"
 ];
-const officeImage = "/image.png"; // screenshot wali image
+const officeImage = `${import.meta.env.BASE_URL}image.png`; // screenshot wali image
 
 export default function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
