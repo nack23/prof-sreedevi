@@ -55,7 +55,7 @@ export default function Biosketch() {
     <div className="max-w-6xl mx-auto px-8 py-12 flex flex-col md:flex-row gap-12">
       {/* Sidebar (Unchanged) */}
       <div className="w-full md:w-[300px] shrink-0">
-        <img src="/prof1.png" alt="Dr. Sreedevi Upadhyayula" className="w-full rounded-xl shadow-lg" />
+        <img src={`${import.meta.env.BASE_URL}prof1.png`} alt="Dr. Sreedevi Upadhyayula" className="w-full rounded-xl shadow-lg" />
         <div className="mt-6 text-center md:text-left">
           <h2 className="text-xl font-bold text-stone-900">Dr. Sreedevi Upadhyayula</h2>
           <p className="text-stone-700 font-semibold mt-1">Professor (HAG) and</p>
