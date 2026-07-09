@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@keyframes bubble {
+    0%   { transform: translateY(0) scale(1);     opacity: 0.9; }
+    100% { transform: translateY(-26px) scale(0.4); opacity: 0; }
+  }
+  .animate-bubble { animation: bubble 2.6s ease-in infinite; }
+
+  @keyframes fadeup {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeup { animation: fadeup 0.8s ease-out both; }
+
+  @keyframes shimmer {
+    0%   { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .animate-shimmer { animation: shimmer 3s linear infinite; }
