@@ -126,7 +126,7 @@ export default function Footer({ onNavigate }) {
               rel="noopener noreferrer"
               className="font-semibold text-white hover:underline"
             >
-              zahid
+              Alam
             </a>
           </p>
         </div>
