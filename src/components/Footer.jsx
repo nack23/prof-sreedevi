@@ -121,12 +121,12 @@ export default function Footer({ onNavigate }) {
           <p className="text-[11px] text-white/80 mt-1">
             Redesigned by{" "}
             <a
-              href="https://www.linkedin.com/in/qais23"
+              href="https://www.linkedin.com/in/mohalam"
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-white hover:underline"
             >
-              Qais
+              zahid
             </a>
           </p>
         </div>
